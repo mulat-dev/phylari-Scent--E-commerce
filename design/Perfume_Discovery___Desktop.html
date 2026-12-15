@@ -1,0 +1,716 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sillage Botanica — Botanical Parfums</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bb27811d85adde4b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004541',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#115E59',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#4B6360',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CDE8E4',
+        'on-secondary-container': '#1D3532',
+        'tertiary': '#7F0023',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDADB',
+        'on-tertiary-container': '#67001B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#7C2D12',
+        'background': '#FDFBF7',
+        'on-background': '#191C1C',
+        'surface': '#FDFBF7',
+        'surface-dim': '#E6E3DC',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F4EE',
+        'surface-container': '#F0ECE3',
+        'surface-container-high': '#E8E3D8',
+        'surface-container-highest': '#DFD9CC',
+        'on-surface': '#191C1C',
+        'surface-variant': '#DAE5E2',
+        'on-surface-variant': '#3F4947',
+        'outline': '#5C6664',
+        'outline-variant': '#C4C9C7',
+        'inverse-surface': '#191C1C',
+        'inverse-on-surface': '#F7F4EE',
+        'inverse-primary': '#8FD3CC',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Skip Link for Keyboard Navigation -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded-full focus:bg-primary focus:text-on-primary focus:font-label focus:text-label-lg focus:ring-2 focus:ring-primary focus:ring-offset-2">
+      Skip to catalog
+    </a>
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-primary text-on-primary py-gutter-sm px-page-margin text-center">
+      <p class="font-label text-label-md" data-design-text-token="label-md">
+        Complimentary 2 ml discovery vial with every 50 ml bottle · Carbon-neutral delivery
+      </p>
+    </div>
+
+    <!-- Primary Header -->
+    <header class="sticky top-0 z-30 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-xl">
+          <a href="#main-content" class="flex items-center gap-gutter-sm rounded-DEFAULT focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">spa</span>
+            <span class="font-headline text-headline-md text-on-surface tracking-tight" data-design-text-token="headline-md">Sillage Botanica</span>
+          </a>
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="#catalog-grid" class="font-label text-label-lg text-primary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="label-lg">Collection</a>
+            <a href="#featured-duo" class="font-label text-label-lg text-on-surface-variant hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="label-lg">Scent Notes</a>
+            <a href="#accessibility-note" class="font-label text-label-lg text-on-surface-variant hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" data-design-text-token="label-lg">Ingredients</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- Search Input -->
+          <div class="relative w-64">
+            <label for="desktop-search" class="sr-only">Search fragrances or notes</label>
+            <span class="material-symbols-outlined text-[18px] text-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="desktop-search" type="search" placeholder="Search cedar, iris, fig..." class="min-h-[44px] w-full pl-10 pr-gutter-md py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary placeholder:text-outline font-body text-body-md">
+          </div>
+
+          <!-- Cart Trigger -->
+          <button id="open-cart-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-haspopup="dialog" aria-controls="cart-drawer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Bag</span>
+            <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-surface-container-lowest text-primary font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-1 max-w-[1280px] w-full mx-auto px-page-margin py-section flex flex-col gap-section">
+      <!-- Editorial Hero + Stakeholder State Switcher -->
+      <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl">
+        <div class="max-w-prose flex flex-col gap-gutter-sm">
+          <h1 class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Small-batch botanical parfums, transparently formulated.
+          </h1>
+          <p class="text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Filter by scent family or concentration, inspect full botanical notes, and navigate effortlessly by keyboard or screen reader.
+          </p>
+        </div>
+
+        <!-- UI State Preview Controls (for Stakeholder Review) -->
+        <div class="flex flex-col gap-gutter-xs bg-surface-container-low p-gutter-md rounded-lg border border-outline-variant shrink-0">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Storefront state preview</span>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Preview storefront UI states">
+            <button type="button" data-preview-state="live" aria-pressed="true" class="state-toggle min-h-[36px] px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Live</button>
+            <button type="button" data-preview-state="loading" aria-pressed="false" class="state-toggle min-h-[36px] px-gutter-md rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Loading</button>
+            <button type="button" data-preview-state="empty" aria-pressed="false" class="state-toggle min-h-[36px] px-gutter-md rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Empty</button>
+            <button type="button" data-preview-state="error" aria-pressed="false" class="state-toggle min-h-[36px] px-gutter-md rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Error</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter & Sort Bar -->
+      <section aria-label="Catalog filters" class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+        <!-- Scent Family Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by scent family">
+          <button type="button" data-family="All" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+            <span data-design-text-token="label-lg">All scents</span>
+          </button>
+          <button type="button" data-family="Woody" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Woody</span>
+          </button>
+          <button type="button" data-family="Floral" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Floral</span>
+          </button>
+          <button type="button" data-family="Citrus" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Citrus</span>
+          </button>
+          <button type="button" data-family="Amber" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Amber</span>
+          </button>
+        </div>
+
+        <!-- Concentration & Sort Controls -->
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-xs">
+            <label for="concentration-select" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Concentration</label>
+            <select id="concentration-select" class="min-h-[44px] pl-gutter-md pr-8 py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary font-body text-body-md">
+              <option value="All">All intensities</option>
+              <option value="Eau de Parfum">Eau de Parfum (18%)</option>
+              <option value="Extrait">Extrait de Parfum (26%)</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <label for="sort-select" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Sort</label>
+            <select id="sort-select" class="min-h-[44px] pl-gutter-md pr-8 py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary font-body text-body-md">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to high</option>
+              <option value="price-desc">Price: High to low</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Status Region for Screen Readers -->
+      <div id="catalog-status" aria-live="polite" class="flex items-center justify-between text-body-md text-on-surface-variant">
+        <span id="results-count" data-design-text-token="body-md">Showing 6 of 6 botanical parfums</span>
+        <button id="clear-filters-inline" type="button" hidden class="font-label text-label-md text-primary underline hover:text-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          Clear all filters
+        </button>
+      </div>
+
+      <!-- STATE 1: Error State Banner -->
+      <section id="state-error" hidden aria-label="Error loading catalog">
+        <div role="alert" data-component-id="alert-error" data-component-type="alert" data-component-variant="error" class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-error-container text-on-error-container border border-error/30">
+          <div class="flex items-start sm:items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[24px] shrink-0" aria-hidden="true">error</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md" data-design-text-token="title-md">Unable to load fragrance catalog</h2>
+              <p class="text-body-md" data-design-text-token="body-md">Our apothecary inventory service timed out. Check your connection and retry.</p>
+            </div>
+          </div>
+          <button id="retry-load-btn" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-error text-on-error font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error focus-visible:ring-offset-2 shrink-0">
+            <span data-design-text-token="label-lg">Retry loading</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STATE 2: Loading Skeleton Grid -->
+      <section id="state-loading" hidden aria-label="Loading fragrances" aria-busy="true" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden animate-pulse">
+          <div class="aspect-[4/3] bg-surface-container"></div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="h-6 bg-surface-container rounded w-2/3"></div>
+            <div class="h-4 bg-surface-container rounded w-1/2"></div>
+            <div class="h-10 bg-surface-container rounded w-full mt-2"></div>
+          </div>
+        </div>
+        <div class="flex flex-col rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden animate-pulse">
+          <div class="aspect-[4/3] bg-surface-container"></div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="h-6 bg-surface-container rounded w-2/3"></div>
+            <div class="h-4 bg-surface-container rounded w-1/2"></div>
+            <div class="h-10 bg-surface-container rounded w-full mt-2"></div>
+          </div>
+        </div>
+        <div class="flex flex-col rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden animate-pulse">
+          <div class="aspect-[4/3] bg-surface-container"></div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="h-6 bg-surface-container rounded w-2/3"></div>
+            <div class="h-4 bg-surface-container rounded w-1/2"></div>
+            <div class="h-10 bg-surface-container rounded w-full mt-2"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATE 3: Empty State -->
+      <section id="state-empty" hidden aria-label="No matching fragrances" class="flex flex-col items-center text-center py-section px-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant gap-gutter-md">
+        <span class="material-symbols-outlined text-[40px] text-outline" aria-hidden="true">search_off</span>
+        <div class="flex flex-col gap-gutter-xs max-w-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">No fragrances match your filters</h2>
+          <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">Try clearing your scent family or search terms to explore the full Sillage Botanica collection.</p>
+        </div>
+        <button id="empty-reset-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-primary border border-primary font-label text-label-lg hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Reset all filters</span>
+        </button>
+      </section>
+
+      <!-- STATE 4: Live Catalog Grid (2-col featured + 3-col catalog) -->
+      <div id="catalog-content" class="flex flex-col gap-section">
+        <section id="featured-duo" aria-label="Featured fragrances" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Featured Card 1 -->
+          <article data-product-id="cedar-vetiver" data-family="Woody" data-concentration="Eau de Parfum" data-price="148" data-notes="cedarwood vetiver cardamom" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFUp0DeTF9ymvwjOKkgUyCw2NWEXW_OG0JpNhGZq5STzYEZYgScq3Zkwoejc57YZuEfCcr3f82xDX8J5xBHcRj2ee4CaHoxnWRv-ZcNa0Fu4a0koNbgkC9tWKgozdv6-SA33a0GY1dygsyknNGlZOIBuYhSqXUiL8lKBuKmqfo47Q9ZJjgfYpKm74axVsvEsqS3ZpVlokJdHJIVEMRxM0ai1nYV7HbVhv5n1BtHBeQywCpmQA_t9-Juw5ZRD2Ijio" alt="Amber glass bottle of Cedar and Vetiver beside dried cedarwood on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="47e6e5aa56b731cb===../../images/perfume_cedar_vetiver.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Woody</span>
+              <span class="absolute top-3 right-3 px-gutter-sm py-1 rounded-full bg-tertiary text-on-tertiary font-label text-label-md" data-design-text-token="label-md">Signature</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Cedar &amp; Vetiver</h2>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$148.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EAU DE PARFUM · 50 ML · 18%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Atlas cedarwood, smoky Haitian vetiver root, and crushed green cardamom.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="cedar-vetiver" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Featured Card 2 -->
+          <article data-product-id="neroli-mist" data-family="Floral" data-concentration="Eau de Parfum" data-price="136" data-notes="neroli orange blossom petitgrain" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9sm1rSNa54DcECRT0JVvBif0_XzNapMkdL2S7eJYBsFluXNiLQm9p0cRdtA5kUCQsMUEaGbHIb2QUNH79MjKv7cUGPijDljBnn2c4DiIfEOj6KvzxwMYGOuNNOH5GKcyCFoHxbyp9XjXQlIZwCz8FoudSVZJtzq56fvz4bGB5cKXazrhpTp46tmT0oLDq9zVpWbBR6Sg_6JDMUHc1U34Ff12REnqkaITJyGinZfKgeT_mEE2R8rWUV2xonBCl" alt="Frosted glass bottle of Neroli Mist beside white orange blossoms on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="9b5ba1ba9c4b3c35===../../images/perfume_neroli_mist.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Floral</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Neroli Mist</h2>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$136.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EAU DE PARFUM · 50 ML · 18%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Tunisian orange blossom, crisp petitgrain leaf, and rain-washed white musk.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="neroli-mist" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </section>
+
+        <!-- 3-Column Catalog Grid -->
+        <section id="catalog-grid" aria-label="Full fragrance collection" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Card 3 -->
+          <article data-product-id="smoked-fig" data-family="Woody" data-concentration="Extrait" data-price="172" data-notes="fig leaf black tea sandalwood" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkDaVS7wqEOm8o4z_NiLo_1ctmrRKrAC4XgEdTlBZVUdVoUUGnmi2DSalcCDHzqN92abeS5w3dUfF2pdZhSoFkpU2JjAPlJXipR24NbItk-RpIUaLHXtWDQvhil0cjoDSlvRyvZIO3SXGkKPGT9l95A-6Gix2hI0jrb-_IMLKnHhydVk1KF37kfZJOB9oYaFw7Wl7E_wE3X_VMboMHlYwh2bfLaefQ8H_HOBrGpIYTqbb1ZI63X7ZHCyVFew" alt="Olive glass bottle of Smoked Fig beside a fresh fig leaf on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="42c1601c00f7c6f5===../../images/perfume_smoked_fig.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Woody</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Smoked Fig</h3>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$172.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EXTRAIT · 50 ML · 26%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Crushed green fig leaf, roasted lapsang tea, and creamy Australian sandalwood.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="smoked-fig" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article data-product-id="white-iris" data-family="Floral" data-concentration="Extrait" data-price="165" data-notes="iris orris root violet leaf" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrABffuhv9R_8jcPfGevWogXDEhjbTHLO8V6xD6_eO249DUo7bR3cALTjksjqwMPPMgZE36bYPuO3Bx_k39yD2E0_Ukbo-dFXpNuIc-ewz02YRZ7BJlU7eb97854n3BC_8B7rdatswIuanHJuf9zjk6wgmcs86ZF9eWX-B-jdFJq-8MKw8iuqxP_H5a5u1woe5ntp7ueukkVq7UcW6ZMVKRkc-OBEF__AZvpi-S293e1jFryMhSR1UWlIhBSC60" alt="Porcelain-capped bottle of White Iris beside a dried iris stem on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="e56431830d50b5a2===../../images/perfume_white_iris.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Floral</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">White Iris</h3>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$165.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EXTRAIT · 50 ML · 26%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Florentine orris butter, dewy violet leaf, and raw linen accord.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="white-iris" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article data-product-id="ambergris-salt" data-family="Amber" data-concentration="Eau de Parfum" data-price="154" data-notes="ambergris sea salt labdanum" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7rI-XJBznnDLQjQWi2kuEFGd-qOOKe3lyUzTjJK5bvXeLvKwsrRkTP6QvdTkFHctttJLV5h1KFE3ojWoi8riP0p0FrmkDvi5qdAMen-9QvYhAN9qRZvqgf86UgIs_ew-93AUQr_aFyNSbngS9yVHObMLcq4my3RFZdL54jGauov18mgNYHwRNWcRvNHolRM1v2KwiCOs0FYV0kyZ7w7zuD5G46hqSwTyz7SrcMPDWgaElbECIfEzSoj82ObcN1tk" alt="Sea-glass teal bottle of Ambergris Salt beside sea salt crystals on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="3fc4364a6a648083===../../images/perfume_ambergris_salt.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Amber</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Ambergris Salt</h3>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$154.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EAU DE PARFUM · 50 ML · 18%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Mineral sea salt, warm Spanish labdanum resin, and sun-bleached driftwood.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="ambergris-salt" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article data-product-id="bergamot-rind" data-family="Citrus" data-concentration="Eau de Parfum" data-price="128" data-notes="bergamot yuzu cypress" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col h-full rounded-lg bg-surface-container-lowest border border-outline-variant overflow-hidden shadow-[0_4px_20px_rgba(25,28,28,0.05)]">
+            <div class="relative aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_8BAflt4tCYBHK_pbMrq47Rg1LshD0oPGa6F7ZNaMqYZT6PkNdVEczAgNpJhkq8-T8qBOfspopheNybL7eHtEHKWpAlA11RyJhXTJCJSXQC6nByenR0JWjz7M8zrdaUZw9eSKP4gnVXEpQ6KDGwajQ3g2DDYV1WiInw0oEQlm85ky7LluiSgczPaOTtgK3FKgHmiQfj2slzh4BBtiFiJ1E-YZEaItkq77KMCSIK_a8IK6j57s6eXHYM91jaGYaQ8" alt="Golden glass bottle of Bergamot Rind beside a dried bergamot slice on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="2de8265827e3b455===../../images/perfume_bergamot_rind.jpg">
+              <span class="absolute top-3 left-3 px-gutter-sm py-1 rounded-full bg-surface-container-lowest/95 text-primary font-label text-label-md border border-outline-variant" data-design-text-token="label-md">Citrus</span>
+            </div>
+            <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Bergamot Rind</h3>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">$128.00</span>
+              </header>
+              <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">EAU DE PARFUM · 50 ML · 18%</p>
+              <p class="text-body-md text-on-surface-variant flex-1" data-design-text-token="body-md">Cold-pressed Calabrian bergamot, tart Japanese yuzu, and blue cypress.</p>
+              <footer class="pt-gutter-sm">
+                <button type="button" data-add-id="bergamot-rind" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to bag</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="accessibility-note" class="border-t border-outline-variant bg-surface-container-low mt-auto">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sillage Botanica</span>
+          <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">IFRA-compliant botanical formulations · WCAG AA accessible storefront</p>
+        </div>
+        <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">BATCH 2026.12 · ALLERGEN TRANSPARENT</span>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Cart Drawer -->
+    <div id="cart-backdrop" hidden class="fixed inset-0 z-40 bg-inverse-surface/40"></div>
+    <aside id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" class="fixed top-0 right-0 z-50 w-full max-w-md min-h-screen bg-surface-container-lowest border-l border-outline-variant shadow-xl flex flex-col">
+      <header class="flex items-center justify-between p-gutter-lg border-b border-outline-variant">
+        <h2 id="cart-drawer-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Your Bag</h2>
+        <button id="close-cart-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close bag drawer" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div id="cart-items-list" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Populated by inline script -->
+      </div>
+
+      <footer class="p-gutter-lg border-t border-outline-variant bg-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Subtotal</span>
+          <span id="cart-subtotal" class="font-mono text-mono-md text-primary font-bold tabular-nums" data-design-text-token="mono-md">$284.00</span>
+        </div>
+        <a href="../checkout-desktop/CartCheckoutDesktop.html" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Proceed to checkout</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </footer>
+    </aside>
+  </div>
+
+  <script>
+    (function() {
+      var products = {
+        'cedar-vetiver': { name: 'Cedar & Vetiver', price: 148, spec: '50 ml · Eau de Parfum' },
+        'neroli-mist': { name: 'Neroli Mist', price: 136, spec: '50 ml · Eau de Parfum' },
+        'smoked-fig': { name: 'Smoked Fig', price: 172, spec: '50 ml · Extrait' },
+        'white-iris': { name: 'White Iris', price: 165, spec: '50 ml · Extrait' },
+        'ambergris-salt': { name: 'Ambergris Salt', price: 154, spec: '50 ml · Eau de Parfum' },
+        'bergamot-rind': { name: 'Bergamot Rind', price: 128, spec: '50 ml · Eau de Parfum' }
+      };
+
+      var cart = [
+        { id: 'cedar-vetiver', qty: 1 },
+        { id: 'neroli-mist', qty: 1 }
+      ];
+
+      var selectedFamily = 'All';
+      var previewMode = 'live';
+
+      var searchInput = document.getElementById('desktop-search');
+      var concSelect = document.getElementById('concentration-select');
+      var sortSelect = document.getElementById('sort-select');
+      var resultsCount = document.getElementById('results-count');
+      var clearInlineBtn = document.getElementById('clear-filters-inline');
+      var catalogContent = document.getElementById('catalog-content');
+      var stateLoading = document.getElementById('state-loading');
+      var stateEmpty = document.getElementById('state-empty');
+      var stateError = document.getElementById('state-error');
+
+      function applyFiltersAndState() {
+        stateLoading.hidden = previewMode !== 'loading';
+        stateError.hidden = previewMode !== 'error';
+
+        if (previewMode === 'loading' || previewMode === 'error') {
+          catalogContent.hidden = true;
+          stateEmpty.hidden = true;
+          return;
+        }
+
+        if (previewMode === 'empty') {
+          catalogContent.hidden = true;
+          stateEmpty.hidden = false;
+          resultsCount.textContent = 'Showing 0 of 6 botanical parfums';
+          return;
+        }
+
+        var q = (searchInput.value || '').trim().toLowerCase();
+        var conc = concSelect.value;
+        var cards = Array.prototype.slice.call(document.querySelectorAll('.product-card'));
+        var visibleCount = 0;
+
+        cards.forEach(function(card) {
+          var fam = card.getAttribute('data-family');
+          var cConc = card.getAttribute('data-concentration');
+          var title = card.querySelector('h2, h3').textContent.toLowerCase();
+          var notes = card.getAttribute('data-notes').toLowerCase();
+
+          var matchFam = selectedFamily === 'All' || fam === selectedFamily;
+          var matchConc = conc === 'All' || cConc === conc;
+          var matchSearch = !q || title.indexOf(q) !== -1 || notes.indexOf(q) !== -1;
+
+          var show = matchFam && matchConc && matchSearch;
+          card.hidden = !show;
+          if (show) visibleCount++;
+        });
+
+        var hasActiveFilter = selectedFamily !== 'All' || conc !== 'All' || q.length > 0;
+        clearInlineBtn.hidden = !hasActiveFilter;
+
+        if (visibleCount === 0) {
+          catalogContent.hidden = true;
+          stateEmpty.hidden = false;
+        } else {
+          catalogContent.hidden = false;
+          stateEmpty.hidden = true;
+        }
+        resultsCount.textContent = 'Showing ' + visibleCount + ' of 6 botanical parfums';
+      }
+
+      document.querySelectorAll('.family-chip').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          selectedFamily = btn.getAttribute('data-family');
+          document.querySelectorAll('.family-chip').forEach(function(other) {
+            var active = other === btn;
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+            other.className = active
+              ? 'family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change'
+              : 'family-chip inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change';
+          });
+          previewMode = 'live';
+          syncStateButtons();
+          applyFiltersAndState();
+        });
+      });
+
+      function syncStateButtons() {
+        document.querySelectorAll('.state-toggle').forEach(function(b) {
+          var active = b.getAttribute('data-preview-state') === previewMode;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.className = active
+            ? 'state-toggle min-h-[36px] px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2'
+            : 'state-toggle min-h-[36px] px-gutter-md rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container font-label text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2';
+        });
+      }
+
+      document.querySelectorAll('.state-toggle').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          previewMode = btn.getAttribute('data-preview-state');
+          syncStateButtons();
+          applyFiltersAndState();
+        });
+      });
+
+      function resetAllFilters() {
+        selectedFamily = 'All';
+        concSelect.value = 'All';
+        searchInput.value = '';
+        previewMode = 'live';
+        syncStateButtons();
+        var allBtn = document.querySelector('.family-chip[data-family="All"]');
+        if (allBtn) allBtn.click();
+      }
+
+      document.getElementById('empty-reset-btn').addEventListener('click', resetAllFilters);
+      clearInlineBtn.addEventListener('click', resetAllFilters);
+      document.getElementById('retry-load-btn').addEventListener('click', function() {
+        previewMode = 'live';
+        syncStateButtons();
+        applyFiltersAndState();
+      });
+
+      searchInput.addEventListener('input', applyFiltersAndState);
+      concSelect.addEventListener('change', applyFiltersAndState);
+
+      sortSelect.addEventListener('change', function() {
+        var grid = document.getElementById('catalog-grid');
+        var cards = Array.prototype.slice.call(grid.querySelectorAll('.product-card'));
+        cards.sort(function(a, b) {
+          var pa = Number(a.getAttribute('data-price'));
+          var pb = Number(b.getAttribute('data-price'));
+          if (sortSelect.value === 'price-asc') return pa - pb;
+          if (sortSelect.value === 'price-desc') return pb - pa;
+          return 0;
+        });
+        cards.forEach(function(c) { grid.appendChild(c); });
+      });
+
+      // Cart Drawer logic
+      var drawer = document.getElementById('cart-drawer');
+      var backdrop = document.getElementById('cart-backdrop');
+      var cartList = document.getElementById('cart-items-list');
+      var badge = document.getElementById('cart-count-badge');
+      var subtotalEl = document.getElementById('cart-subtotal');
+
+      function renderCart() {
+        var totalQty = 0;
+        var totalAmt = 0;
+        cartList.innerHTML = '';
+
+        if (cart.length === 0) {
+          cartList.innerHTML = '<p class="text-body-md text-on-surface-variant py-gutter-xl text-center">Your bag is currently empty.</p>';
+        } else {
+          cart.forEach(function(item) {
+            var p = products[item.id];
+            totalQty += item.qty;
+            totalAmt += p.price * item.qty;
+
+            var row = document.createElement('div');
+            row.className = 'flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT bg-surface-container-low border border-outline-variant';
+            row.innerHTML =
+              '<div class="flex flex-col gap-0.5">' +
+                '<span class="font-title text-title-md text-on-surface">' + p.name + '</span>' +
+                '<span class="font-mono text-mono-sm text-on-surface-variant">' + p.spec + '</span>' +
+                '<span class="font-mono text-mono-md text-primary tabular-nums">$' + (p.price * item.qty).toFixed(2) + '</span>' +
+              '</div>' +
+              '<div class="flex items-center gap-gutter-xs">' +
+                '<button type="button" aria-label="Decrease quantity of ' + p.name + '" data-dec="' + item.id + '" class="w-9 h-9 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">-</button>' +
+                '<span class="w-6 text-center font-mono text-mono-md tabular-nums">' + item.qty + '</span>' +
+                '<button type="button" aria-label="Increase quantity of ' + p.name + '" data-inc="' + item.id + '" class="w-9 h-9 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">+</button>' +
+              '</div>';
+            cartList.appendChild(row);
+          });
+        }
+
+        badge.textContent = String(totalQty);
+        subtotalEl.textContent = '$' + totalAmt.toFixed(2);
+      }
+
+      cartList.addEventListener('click', function(e) {
+        var decId = e.target.getAttribute('data-dec');
+        var incId = e.target.getAttribute('data-inc');
+        if (decId) {
+          cart = cart.map(function(i) { return i.id === decId ? { id: i.id, qty: i.qty - 1 } : i; }).filter(function(i) { return i.qty > 0; });
+          renderCart();
+        } else if (incId) {
+          cart = cart.map(function(i) { return i.id === incId ? { id: i.id, qty: i.qty + 1 } : i; });
+          renderCart();
+        }
+      });
+
+      function openDrawer() {
+        drawer.hidden = false;
+        backdrop.hidden = false;
+        document.getElementById('close-cart-btn').focus();
+      }
+      function closeDrawer() {
+        drawer.hidden = true;
+        backdrop.hidden = true;
+        document.getElementById('open-cart-btn').focus();
+      }
+
+      document.getElementById('open-cart-btn').addEventListener('click', openDrawer);
+      document.getElementById('close-cart-btn').addEventListener('click', closeDrawer);
+      backdrop.addEventListener('click', closeDrawer);
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && !drawer.hidden) closeDrawer();
+      });
+
+      document.querySelectorAll('.add-to-bag-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var id = btn.getAttribute('data-add-id');
+          var existing = cart.find(function(i) { return i.id === id; });
+          if (existing) { existing.qty += 1; } else { cart.push({ id: id, qty: 1 }); }
+          renderCart();
+          openDrawer();
+        });
+      });
+
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>

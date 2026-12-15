@@ -1,0 +1,6 @@
+{
+  "name": "Sillage Botanica",
+  "description": "Small-batch botanical parfums, transparently formulated. Discover fragrances by scent family, concentration, and full botanical notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
