@@ -70,7 +70,11 @@ export default function App() {
 
     const matched = PERFUMES.filter((p) => {
       const matchFamily = selectedFamily === 'All' || p.family === selectedFamily;
-      const matchBrand = selectedBrand === 'All' || p.brand === selectedBrand;
+      const selectedBrandName =
+        selectedBrand === 'Yves Saint Laurent (YSL)'
+          ? 'Yves Saint Laurent'
+          : selectedBrand;
+      const matchBrand = selectedBrand === 'All' || p.brand === selectedBrandName;
       const matchConc = concentration === 'All' || p.concentration === concentration;
       const matchQuery =
         !q ||
@@ -255,7 +259,7 @@ export default function App() {
               >
                 <option value="All">All brands</option>
                 {BRAND_HOUSES.map((house) => (
-                  <option key={house.name} value={house.name}>
+                  <option key={house.number} value={house.name}>
                     {house.name}
                   </option>
                 ))}

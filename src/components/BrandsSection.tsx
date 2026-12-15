@@ -38,26 +38,37 @@ export function BrandsSection({ selectedBrand, onSelectBrand }: BrandsSectionPro
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
           {BRAND_HOUSES.map((house) => {
             const isSelected = selectedBrand === house.name;
-            const perfume = PERFUMES.find((item) => item.brand === house.name);
+            const brandName =
+              house.name === 'Yves Saint Laurent (YSL)'
+                ? 'Yves Saint Laurent'
+                : house.name;
+            const perfume = PERFUMES.find((item) => item.brand === brandName);
+            const photoUrl = perfume?.image ?? house.imageUrl;
             return (
-              <button
-                key={house.name}
-                type="button"
-                aria-pressed={isSelected}
-                onClick={() => onSelectBrand(isSelected ? 'All' : house.name)}
-                className={`group text-left overflow-hidden rounded-2xl border transition-all duration-150 flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary cursor-pointer ${
+              <div
+                key={house.number}
+                className={`group overflow-hidden rounded-2xl border transition-all duration-150 flex flex-col ${
                   isSelected
                     ? 'bg-primary text-on-primary border-primary'
                     : 'bg-surface-container-lowest text-on-surface border-outline-variant hover:border-secondary hover:bg-surface-container-low'
                 }`}
               >
-                {perfume?.image && (
+                <button
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => onSelectBrand(isSelected ? 'All' : house.name)}
+                  className="w-full text-left flex flex-col flex-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary cursor-pointer"
+                >
                   <div className="relative aspect-[4/3] overflow-hidden bg-surface-container">
                     <img
-                      src={perfume.image}
-                      alt={`${perfume.brand} ${perfume.name} perfume bottle`}
+                      src={photoUrl}
+                      alt={`${house.name} perfume bottle`}
                       referrerPolicy="no-referrer"
                       loading="lazy"
+                      onError={(event) => {
+                        event.currentTarget.onerror = null;
+                        event.currentTarget.src = house.imageUrl;
+                      }}
                       className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-200"
                     />
                     <div
@@ -69,46 +80,60 @@ export function BrandsSection({ selectedBrand, onSelectBrand }: BrandsSectionPro
                       aria-hidden="true"
                     />
                   </div>
-                )}
 
-                <div className="p-5 flex flex-col justify-between gap-3 flex-1">
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex flex-col gap-0.5">
-                      <span
-                        className={`font-headline text-[22px] leading-[28px] font-semibold ${
-                          isSelected ? 'text-on-primary' : 'text-on-surface'
-                        }`}
-                      >
-                        {house.name}
-                      </span>
-                      <span
-                        className={`font-mono text-[11px] ${
-                          isSelected ? 'text-on-primary/80' : 'text-secondary'
-                        }`}
-                      >
-                        {house.city}
-                      </span>
+                  <div className="p-5 flex flex-col justify-between gap-3 flex-1">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex flex-col gap-0.5">
+                        <span
+                          className={`font-headline text-[22px] leading-[28px] font-semibold ${
+                            isSelected ? 'text-on-primary' : 'text-on-surface'
+                          }`}
+                        >
+                          {house.name}
+                        </span>
+                        <span
+                          className={`font-mono text-[11px] ${
+                            isSelected ? 'text-on-primary/80' : 'text-secondary'
+                          }`}
+                        >
+                          {house.city}
+                        </span>
+                      </div>
+
+                      {isSelected ? (
+                        <Check className="w-4 h-4 text-on-primary shrink-0 mt-1" aria-hidden="true" />
+                      ) : (
+                        <ArrowRight
+                          className="w-4 h-4 text-on-surface-variant group-hover:translate-x-0.5 transition-transform shrink-0 mt-1"
+                          aria-hidden="true"
+                        />
+                      )}
                     </div>
 
-                    {isSelected ? (
-                      <Check className="w-4 h-4 text-on-primary shrink-0 mt-1" aria-hidden="true" />
-                    ) : (
-                      <ArrowRight
-                        className="w-4 h-4 text-on-surface-variant group-hover:translate-x-0.5 transition-transform shrink-0 mt-1"
-                        aria-hidden="true"
-                      />
-                    )}
+                    <p
+                      className={`text-xs leading-[18px] ${
+                        isSelected ? 'text-on-primary/85' : 'text-on-surface-variant'
+                      }`}
+                    >
+                      {house.tagline}
+                    </p>
                   </div>
+                </button>
 
-                  <p
-                    className={`text-xs leading-[18px] ${
-                      isSelected ? 'text-on-primary/85' : 'text-on-surface-variant'
-                    }`}
-                  >
-                    {house.tagline}
-                  </p>
-                </div>
-              </button>
+                <a
+                  href={house.imageSearchUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={house.suggestedProductPhotoSearch}
+                  className={`px-5 pb-4 text-xs font-bold tracking-[0.2px] underline ${
+                    isSelected
+                      ? 'text-on-primary/85 hover:text-on-primary'
+                      : 'text-secondary hover:text-on-surface'
+                  }`}
+                >
+                  Photo search · #{house.number}
+                </a>
+              </div>
             );
           })}
         </div>

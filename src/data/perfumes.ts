@@ -1,3 +1,4 @@
+import { BRAND_PACK, type BrandPackRecord } from './brandPack';
 import { ADDITIONAL_PERFUMES } from './additionalPerfumes';
 
 export type ScentFamily = 'Woody' | 'Floral' | 'Citrus' | 'Amber';
@@ -15,7 +16,14 @@ export interface FragranceNote {
   detail: string;
 }
 
-export interface BrandHouse {
+export interface BrandHouse extends BrandPackRecord {
+  name: string;
+  city: string;
+  tagline: string;
+  imageUrl: string;
+}
+
+interface HouseDetail {
   name: string;
   city: string;
   tagline: string;
@@ -59,7 +67,7 @@ export interface Perfume {
   packagingNote: string;
 }
 
-export const BRAND_HOUSES: BrandHouse[] = [
+const LEGACY_HOUSE_DETAILS: HouseDetail[] = [
   {
     name: 'Maison Francis Kurkdjian',
     city: 'Paris, France',
@@ -241,6 +249,22 @@ export const BRAND_HOUSES: BrandHouse[] = [
     tagline: 'Modern British fragrances with refined fruity florals',
   },
 ];
+
+export const BRAND_HOUSES: BrandHouse[] = BRAND_PACK.map((record) => {
+  const detailName =
+    record.brand === 'Yves Saint Laurent (YSL)' ? 'Yves Saint Laurent' : record.brand;
+  const detail = LEGACY_HOUSE_DETAILS.find((house) => house.name === detailName);
+
+  return {
+    ...record,
+    name: record.brand,
+    city: detail?.city ?? 'International',
+    tagline:
+      detail?.tagline ??
+      `Explore ${record.brand} perfume bottles and official photo sources.`,
+    imageUrl: `https://tse1.mm.bing.net/th?q=${encodeURIComponent(record.suggestedProductPhotoSearch)}&w=800&h=600&c=7&rs=1&p=0`,
+  };
+});
 
 export const PERFUMES: Perfume[] = [
   {
